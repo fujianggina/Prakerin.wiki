@@ -141,3 +141,21 @@ Contoh = **usermod -a beel -d System_Analyst -G tech_leader_developer**
 ![](https://1.bp.blogspot.com/-clBh2na3SVo/X7PbjLZ1oqI/AAAAAAAABOc/MDr8ttF0vhgKq5fRIlED9NVBnfAlYHw2gCLcBGAsYHQ/s661/Screenshot_37.png)
 
 ![](https://1.bp.blogspot.com/-Qx_nK3DvEjQ/X7PbqE6GlqI/AAAAAAAABOg/QT-JEvIiRwMPn1fWkA4OofaL3luOPBbVgCLcBGAsYHQ/s653/Screenshot_48.png)
+
+2.> Tentukan subnet yang diperlukan untuk membangun network untuk 120 orang CIDR / untuk setiap divisi?
+
+IP Address           = 172.16.7.1/25
+
+Rumus                = 2 ^ (32 - 35 ) = 2^7 =128
+
+Network              = 172.16.7.0
+
+Broadcast            = 172.16.7.127
+
+IP Host Minimal      = 172.16.7.1
+
+IP Host Maximal      = 172.16.7.126
+
+Range Host IP Aktif  = 172.16.7.1 - 172.16.7.126
+
+Subnetmask           = 255.255.255.(256 - 128 ) = 255.255.255.128
