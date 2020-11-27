@@ -38,5 +38,13 @@ Lalu enter.
 ![](https://1.bp.blogspot.com/-3O759iu3UJ8/X6O2hoHINII/AAAAAAAABD8/s7YzlhbC8rUnkRxxG88qNFBvpXvImr1VQCLcBGAsYHQ/s346/Screenshot_22.png)
 
 
+Selanjutnya kita akan membuat file didalam folder, berikut =
 
+1. Masuklah ke folder yang telah kita buat sebelumnya dengan perintah cd namafolder/.
+
+2. Silahkan masukkan perintah touch namafile.txt untuk membuat teks.
+
+3. Gunakan perintah ls untuk mengecek atau bisa juga dengan perintah ls -lah.
+
+![](https://1.bp.blogspot.com/-5hBUuuGix9o/X8C3EfU5l1I/AAAAAAAABXQ/O9keuggJ4UkP-KFQuyhk325CHHTG0BnpwCLcBGAsYHQ/s614/Screenshot_3.png)
  
