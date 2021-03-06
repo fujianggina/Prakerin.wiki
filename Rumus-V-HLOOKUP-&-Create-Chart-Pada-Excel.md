@@ -4,7 +4,7 @@ VLOOKUP merupakan rumus excel yang berfungsi untuk mencari data pada kolom perta
 
 Bentuk penulisan fungsinya yaitu :
 
-=VLOOKUP(lookup_value,table_array.co_index_num) atau bisa juga dibaca =VLOOKUP(nilai kunci,letak table,nomor kolom).
+=VLOOKUP(lookup_value,table_array,row_index_num) atau bisa juga dibaca =VLOOKUP(nilai kunci,letak table,nomor kolom).
 
 * HLOOKUP
 
