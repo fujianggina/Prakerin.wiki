@@ -78,8 +78,8 @@ Berikut,cara penulisan rumus mid
 
 ![](https://1.bp.blogspot.com/-qpaRRUsbenE/YDnxPKh0E7I/AAAAAAAABe8/mmvceKdESzUhmMeywEsLm4Vc8wAFywobACLcBGAsYHQ/s424/Screenshot_4.png)
 
-* Jika awal karakter lebih besar dari pada panjang teks, maka fungsi MID akan mengeluarkan teks kosong (perhatikan pada nomor 6).
+* Jika awal karakter lebih besar dari pada panjang teks, maka fungsi MID akan mengeluarkan teks kosong (perhatikan contoh 7).
 
-* Jika awal karakter lebih kecil dari pada panjang teks, namun jumlah karakter melebihi panjang teks, maka fungsi MID akan mengeluarkan karakter dari karakter awal hingga ujung teks (Perhatikan nomor 3 & 5).
+* Jika awal karakter lebih kecil dari pada panjang teks, namun jumlah karakter melebihi panjang teks, maka fungsi MID akan mengeluarkan karakter dari karakter awal hingga ujung teks (Perhatikan contoh 3 & 5).
 
-* Jika awal karakter atau jumlah karakter lebih kecil dari 1, maka fungsi MID akan memberikan keluaran nilai kesalahan #VALUE! (Perhatikan nomor 1&4).
+* Jika awal karakter atau jumlah karakter lebih kecil dari 1, maka fungsi MID akan memberikan keluaran nilai kesalahan #VALUE! (Perhatikan contoh 1&4).
