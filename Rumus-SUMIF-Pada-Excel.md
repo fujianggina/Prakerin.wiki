@@ -12,12 +12,12 @@ Rumusnya ;
 
 ![](https://1.bp.blogspot.com/--mTIwi1OCJg/YDn8l-omXNI/AAAAAAAABfI/4gb5_EdDgiUkx5FykCedM8GGv2ogQzIywCLcBGAsYHQ/s539/Screenshot_1.png)
 
-* **=SUMIF(A2:B8;100)** Rumus tersebut digunakan untuk menjumlahkan setiap sel yang bernilai 100 dari range A2:B8.
+* **=SUMIF(B2:B8;100)** Rumus tersebut digunakan untuk menjumlahkan setiap sel yang bernilai 100 dari range B2:B8.
 
-* **=SUMIF(A2:B8;">"&B5)** Rumus tersebut digunakan untuk menjumlahkan setiap sel yang bernilai lebih dari 100 dari range A2 hingga B8
+* **=SUMIF(B2:B8;">"&B5)** Rumus tersebut digunakan untuk menjumlahkan setiap sel yang bernilai lebih dari 100 dari range B2 hingga B8
 
-* Angka yang lebih dari 100 pada range A2:B8 adalah 200,300,200. dan kenapa itu bisa 700 karena setiap yang melebihi 100 itu ditambah, seperti 200+300+200 maka hasilnya akan 700
+* Angka yang lebih dari 100 pada range B2:B8 adalah 200,300,200. dan kenapa itu bisa 700 karena setiap yang melebihi 100 itu ditambah, seperti 200+300+200 maka hasilnya akan 700
 
-* **=SUMIF(A2:B8;"<"&B5)** Rumus tersebut digunakan untuk menjumlahkan setiap sel yang bernilai kurang dari 100 pada range A2:B8.
+* **=SUMIF(B2:B8;"<"&B5)** Rumus tersebut digunakan untuk menjumlahkan setiap sel yang bernilai kurang dari 100 pada range B2:B8.
 
 * Dan angka yang kurang dari 100 yaitu 50 dan 50, lalu ditambah menjadi 50+50=100.
