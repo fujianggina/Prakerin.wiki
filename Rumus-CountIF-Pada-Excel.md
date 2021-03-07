@@ -9,11 +9,11 @@ Berikut adalah cara penulisan rumus countif.
 
 ![](https://1.bp.blogspot.com/-kFJWHsnFmtw/YDpE76BXwBI/AAAAAAAABfQ/36Fx5NrwD8kydTJvtzgN2F2hzxofnkI6QCLcBGAsYHQ/s656/Screenshot_2.png)
 
-* **=COUNTIF(C2:C8;80)** Rumus tersebut digunakan untuk menghitung jumlah cell range L2:L8 yang isinya bernilai 80.
+* **=COUNTIF(L2:L8;80)** Rumus tersebut digunakan untuk menghitung jumlah cell range L2:L8 yang isinya bernilai 80.
 
-* **=COUNTIF(C2:C8;">80")** Rumus ini untuk menghitung jumlah cell yang terdapat di range L2:L8 yang isinya memiliki nilai lebih dari 80.
+* **=COUNTIF(L2:L8;">80")** Rumus ini untuk menghitung jumlah cell yang terdapat di range L2:L8 yang isinya memiliki nilai lebih dari 80.
 
-* **=COUNTIF(C2:C8;"<80")** Rumus tersebut digunakan untuk menghitung jumlah cell range L2:L8 yang berarti isinya bernilai kurang dari 80.
+* **=COUNTIF(L2:L8;"<80")** Rumus tersebut digunakan untuk menghitung jumlah cell range L2:L8 yang berarti isinya bernilai kurang dari 80.
 
 Note :
 
